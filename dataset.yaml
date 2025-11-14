@@ -1,0 +1,10 @@
+# SafeHelmet PPE Detection Dataset
+path: C:/Users/bichu/OneDrive/Desktop/Projects/SafeHelmet/yolo_dataset
+train: images/train
+val: images/val
+
+# Number of classes
+nc: 17
+
+# Class names (SH17 dataset - 17 classes)
+names: ['Hardhat', 'Mask', 'NO-Hardhat', 'NO-Mask', 'NO-Safety Vest', 'Person', 'Safety Cone', 'Safety Vest', 'machinery', 'vehicle', 'hands', 'helmet', 'person-with-helmet', 'safety-suit', 'shoes', 'tools', 'other']
